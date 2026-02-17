@@ -1,0 +1,7 @@
+# 忽略所有数据文件，但保留目录结构
+*
+!.gitignore
+!documents/.gitignore
+!skills/
+!tiktoken_cache/.gitignore
+!vector_stores/.gitignore
