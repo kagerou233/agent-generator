@@ -1,0 +1,23 @@
+.env
+
+.vscode/
+
+__pycache__/
+
+*/node_modules/
+
+*.log
+
+temp/
+
+# ignore session data
+data/session_data/*
+!data/session_data/.gitkeep
+
+# ignore user data (contains password hashes)
+data/users/users.json
+data/users/invitation_codes/codes.json
+
+_local/
+
+COMMIT_MESSAGE.txt

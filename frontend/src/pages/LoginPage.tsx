@@ -74,7 +74,7 @@ export function LoginPage(): JSX.Element {
       <Container maxWidth="sm">
         <Paper elevation={3} sx={{ p: 4 }}>
           <Typography variant="h4" component="h1" gutterBottom align="center">
-            Socratic Agent Generator
+            交互式实验教学平台
           </Typography>
           <Typography
             variant="body2"

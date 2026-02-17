@@ -24,8 +24,8 @@ os.environ["TIKTOKEN_CACHE_DIR"] = str(tiktoken_cache_dir)
 
 # Initialize FastAPI application
 app = FastAPI(
-    title="Socratic Agent API",
-    description="后端API服务，用于驱动AI导师前端。",
+    title="交互式实验教学平台 API",
+    description="后端API服务，用于驱动交互式实验教学平台。",
     version="1.0.0",
 )
 
@@ -53,9 +53,9 @@ def startup_tasks() -> None:
 def root() -> dict:
     """API 根路径，返回 API 信息和文档链接。"""
     return {
-        "name": "Socratic Agent API",
+        "name": "交互式实验教学平台 API",
         "version": "1.0.0",
-        "description": "后端API服务，用于驱动AI导师前端。",
+        "description": "后端API服务，用于驱动交互式实验教学平台。",
         "docs": {
             "swagger": "/docs",
             "redoc": "/redoc",
@@ -73,7 +73,7 @@ def health() -> dict:
 if __name__ == "__main__":
     import uvicorn
 
-    print("🚀 启动 Socratic Agent API 服务器...")
+    print("🚀 启动交互式实验教学平台 API 服务器...")
     server_url = f"http://{API_HOST}:{API_PORT}"
     print(f"🌐 服务地址(后端服务): {server_url}")
     print(f"📚 API 文档: {server_url}/docs")
