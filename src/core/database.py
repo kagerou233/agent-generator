@@ -9,7 +9,7 @@ import models  # noqa: F401
 # Ensure data directory exists
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 
-SQLALCHEMY_DATABASE_URL = f"sqlite:///{DATA_DIR}/socratic_agent.db"
+SQLALCHEMY_DATABASE_URL = f"sqlite:///{DATA_DIR}/lab_teaching.db"
 
 engine = create_engine(
     SQLALCHEMY_DATABASE_URL, connect_args={"check_same_thread": False}
