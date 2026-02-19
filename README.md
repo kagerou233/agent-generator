@@ -138,7 +138,7 @@ agent-generator/
 ├── data/                 # 数据目录
 │   ├── documents/       # 用户文档
 │   ├── skills/          # 技能定义
-│   └── socratic_agent.db # 数据库
+│   └── lab_teaching.db  # 数据库
 ├── .env                 # 环境变量
 ├── .env.example        # 环境变量示例
 ├── requirements.txt    # Python 依赖
@@ -149,7 +149,7 @@ agent-generator/
 
 ### Q: 如何重置数据库？
 
-A: 删除 `data/socratic_agent.db` 文件，重启后端服务会自动重新创建。
+A: 删除 `data/lab_teaching.db` 文件，重启后端服务会自动重新创建。
 
 ### Q: 前端无法连接后端？
 
