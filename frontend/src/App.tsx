@@ -11,7 +11,7 @@ import { SnackbarProvider } from "notistack";
 import theme from "./theme";
 import { AuthProvider } from "./contexts/AuthContext";
 import { NotificationProvider } from "./contexts/NotificationContext";
-import { LoginPage, RegisterPage, HomePage } from "./pages";
+import { LoginPage, RegisterPage, ChatPage } from "./pages";
 
 function App() {
   return (
@@ -25,7 +25,7 @@ function App() {
                 <Route path="/" element={<Navigate to="/login" replace />} />
                 <Route path="/login" element={<LoginPage />} />
                 <Route path="/register" element={<RegisterPage />} />
-                <Route path="/app" element={<HomePage />} />
+                <Route path="/app" element={<ChatPage />} />
                 <Route path="*" element={<Navigate to="/login" replace />} />
               </Routes>
             </NotificationProvider>
